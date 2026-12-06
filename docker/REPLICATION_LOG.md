@@ -10,17 +10,17 @@ ros: ROS 1 Kinetic (in the author's prebuilt image; ROS master on port 11568)
 upstream_docker: prebuilt image (stephanecaron/lipm_walking_controller:1.6, schema-1 manifest that current Docker cannot pull; fetched with skopeo + docker load)
 replication_files: CLAUDE.md, Dockerfile, docker/analyze_logs.py, docker/run_demo.sh, docker/Dockerfile.sim, docker/run_sim.sh, docker/gui_clicker.cpp, docker/out/ (figures + logs)
 base_image: ubuntu:20.04 (log analysis); stephanecaron/lipm_walking_controller:1.6 (Ubuntu 16.04, simulation)
-gpu_required: no
+gpu_required: "no"
 data: bundled (logs/2019-02-21_stair_climbing.flat, 22 MB HRP-4 log from the Airbus staircase)
 demo: (1) headless analysis of the bundled HRP-4 stair-climbing log with the repo's own reader, reproducing paper Fig. 4/5 + metrics; (2) 2019 controller (v1.6 binary) climbing the Airbus staircase with JVRC-1 in headless Choreonoid, then the same analysis on the simulated log
 run_command: docker build -t osrr/stephane-caron__lipm_walking_controller:demo . && docker run --rm --cpus=3 -v $PWD/docker/out:/out osrr/stephane-caron__lipm_walking_controller:demo ; (sim) skopeo copy + docker load, docker build -f docker/Dockerfile.sim -t osrr/stephane-caron__lipm_walking_controller:sim . && docker run --rm --cpus=3 -e ROS_DOMAIN_ID=268 -v $PWD/docker/out:/out osrr/stephane-caron__lipm_walking_controller:sim
 result: success
-result_detail: HRP-4 log: 10 steps, +0.90 m, DCM RMS 21/25 mm (x/y), ZMP in support 99.1%, gains = paper (except Acom 0 vs 20/10), Fig.4/5 reproduced; JVRC-1 Choreonoid sim: 5 stairs of 18.5 cm climbed (+0.883 m CoM, 10 SSP, tilt <4 deg, DCM RMS 9/10 mm); flat floor walk also OK
+result_detail: "HRP-4 log: 10 steps, +0.90 m, DCM RMS 21/25 mm (x/y), ZMP in support 99.1%, gains = paper (except Acom 0 vs 20/10), Fig.4/5 reproduced; JVRC-1 Choreonoid sim: 5 stairs of 18.5 cm climbed (+0.883 m CoM, 10 SSP, tilt <4 deg, DCM RMS 9/10 mm); flat floor walk also OK"
 fixes: upstream image is Docker schema-1 (pull fails) -> skopeo copy to docker-archive + docker load; mc_log_ui forces Qt5Agg -> run under Xvfb (xvfb-run hangs as PID 1 -> own Xvfb launcher); walking is started from RViz GUI -> small mc_rtc ControllerClient (gui_clicker) presses Start standing/Start walking; footstep plan selected via runtime sed of initial_plan in the image's user config; ROS master moved to port 11568
 image_size: demo 456 MB; sim 3.45 GB (upstream 3.44 GB + Xvfb/clicker)
 build_minutes: 1 (demo) + ~3 (skopeo fetch 2 min, docker load 1 min, sim layer <1 min)
 work_minutes: 25
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
