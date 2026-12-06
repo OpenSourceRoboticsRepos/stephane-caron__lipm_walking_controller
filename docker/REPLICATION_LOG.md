@@ -107,7 +107,8 @@ The flat-floor simulation (`custom_forward` plan) completed 5 steps of 0.7 s SSP
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/ICRA/2019/repos/stephane-caron__lipm_walking_controller
+git clone --recurse-submodules -b osrr-replication https://github.com/OpenSourceRoboticsRepos/stephane-caron__lipm_walking_controller.git
+cd stephane-caron__lipm_walking_controller
 # (1) hardware log analysis
 docker build --progress=plain -t osrr/stephane-caron__lipm_walking_controller:demo .
 docker run --rm --cpus=3 --name osrr_lipm -v $PWD/docker/out:/out osrr/stephane-caron__lipm_walking_controller:demo
