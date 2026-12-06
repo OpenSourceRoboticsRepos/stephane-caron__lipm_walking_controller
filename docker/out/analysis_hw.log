@@ -1,0 +1,28 @@
+[demo] log: 2019-02-21_stair_climbing.flat, 789 entries
+[demo] robot: hrp4
+[demo] samples=3510 duration=17.54 s dt=5.0 ms
+[demo] user plots: 26, series missing in log: 0
+[demo] single-support phases=10 (14.0 s total, 1.40 s each)
+[demo] CoM height gain=0.900 m, left-foot height gain=0.900 m (18.0 cm/step over 5 steps)
+[demo] DCM est-des (x)                    RMS=  21.3 mm  mean|e|=  16.9 mm  max|e|=  69.1 mm
+[demo] DCM est-des (y)                    RMS=  24.8 mm  mean|e|=  19.5 mm  max|e|=  71.7 mm
+[demo] ZMP meas-distributed (x)           RMS=  31.6 mm  mean|e|=  22.5 mm  max|e|= 160.8 mm
+[demo] ZMP meas-distributed (y)           RMS=  25.8 mm  mean|e|=  20.4 mm  max|e|= 119.3 mm
+[demo] ZMP meas-desired (x)               RMS=  40.8 mm  mean|e|=  30.3 mm  max|e|= 120.1 mm
+[demo] ZMP meas-desired (y)               RMS=  48.1 mm  mean|e|=  40.9 mm  max|e|=  91.2 mm
+[demo] ZMP distributed-desired (x)        RMS=  44.6 mm  mean|e|=  35.8 mm  max|e|= 129.0 mm
+[demo] ZMP distributed-desired (y)        RMS=  51.2 mm  mean|e|=  40.2 mm  max|e|= 110.6 mm
+[demo] measured ZMP inside support bounding box: 99.1 % of samples
+[demo] Left  foot fz: target mean 211 N, |meas-target| RMS 54.7 N
+[demo] Right foot fz: target mean 210 N, |meas-target| RMS 57.1 N
+[demo] total measured fz mean=400 N (robot weight: HRP-4 ~39 kg -> 383 N, JVRC-1 ~62 kg -> 608 N)
+[demo] IMU body tilt from vertical: mean 8.9 deg, max 17.2 deg
+[demo] MPC failures during climb: 0
+[demo] gains in log: kp=5 ki=20 kz=2 Ti=20 | Acop=(0.01,0.01) Adfz=0.0001 Acom=(0,0)
+[demo] gains in paper: kp=5 ki=20 kz=2 Ti=20 | Acop=(0.01,0.01) Adfz=0.0001 Acom=(20,10)
+[demo] plan in log: SSP=1.4 s DSP=0.2 s swing height=0.24 m CoM height=0.78 m | paper: SSP 1.4 s, DSP 0.2 s, apex 24 cm
+[demo] timings (HRP-4 onboard PC): ControllerRun 0.50 +- 0.10 ms, IK SolverBuildAndSolve 0.24 +- 0.02 ms, Stabilizer 0.13 +- 0.06 ms, MPC 0.27 +- 0.03 ms (n=169)
+[demo] paper: cycle 1.0+-0.4 ms, IK QP 0.4+-0.1 ms, wrench QP 0.3+-0.1 ms, MPC 0.3+-0.1 ms
+[demo] wrote figures to /out: 2019-02-21_stair_climbing_fig4_dcm_tracking.png, 2019-02-21_stair_climbing_fig5_zmp_tracking.png, 2019-02-21_stair_climbing_forces_swingfoot.png
+[demo] scenario: staircase (expect 10 steps, ~0.9 m rise)
+[demo] RESULT: PASS

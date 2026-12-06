@@ -1,0 +1,205 @@
+PDcontroller0: onInitialize() 
+PDcontroller0: on Activated 
+[PDcontroller0] Gain file [PDgains_sim.dat] opened
+[PDcontroller0] tlimit_ratio is set to 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+[PDcontroller0] loadGain
+[PDcontroller0]   R_HIP_P, pgain = 5000, dgain = 30
+[PDcontroller0]   R_HIP_R, pgain = 5000, dgain = 30
+[PDcontroller0]   R_HIP_Y, pgain = 5000, dgain = 30
+[PDcontroller0]   R_KNEE, pgain = 6000, dgain = 50
+[PDcontroller0]   R_ANKLE_R, pgain = 3000, dgain = 20
+[PDcontroller0]   R_ANKLE_P, pgain = 3000, dgain = 20
+[PDcontroller0]   L_HIP_P, pgain = 5000, dgain = 30
+[PDcontroller0]   L_HIP_R, pgain = 5000, dgain = 30
+[PDcontroller0]   L_HIP_Y, pgain = 5000, dgain = 30
+[PDcontroller0]   L_KNEE, pgain = 6000, dgain = 50
+[PDcontroller0]   L_ANKLE_R, pgain = 3000, dgain = 20
+[PDcontroller0]   L_ANKLE_P, pgain = 3000, dgain = 20
+[PDcontroller0]   WAIST_Y, pgain = 5000, dgain = 32
+[PDcontroller0]   WAIST_P, pgain = 5000, dgain = 32
+[PDcontroller0]   WAIST_R, pgain = 5000, dgain = 32
+[PDcontroller0]   NECK_Y, pgain = 1000, dgain = 21
+[PDcontroller0]   NECK_R, pgain = 1000, dgain = 21
+[PDcontroller0]   NECK_P, pgain = 1000, dgain = 21
+[PDcontroller0]   R_SHOULDER_P, pgain = 1100, dgain = 70
+[PDcontroller0]   R_SHOULDER_R, pgain = 1100, dgain = 70
+[PDcontroller0]   R_SHOULDER_Y, pgain = 1100, dgain = 70
+[PDcontroller0]   R_ELBOW_P, pgain = 1200, dgain = 80
+[PDcontroller0]   R_ELBOW_Y, pgain = 1200, dgain = 80
+[PDcontroller0]   R_WRIST_R, pgain = 500, dgain = 24
+[PDcontroller0]   R_WRIST_Y, pgain = 500, dgain = 24
+[PDcontroller0]   R_UTHUMB, pgain = 30, dgain = 3
+[PDcontroller0]   R_LTHUMB, pgain = 30, dgain = 3
+[PDcontroller0]   R_UINDEX, pgain = 30, dgain = 3
+[PDcontroller0]   R_LINDEX, pgain = 30, dgain = 3
+[PDcontroller0]   R_ULITTLE, pgain = 30, dgain = 3
+[PDcontroller0]   R_LLITTLE, pgain = 30, dgain = 3
+[PDcontroller0]   L_SHOULDER_P, pgain = 1100, dgain = 70
+[PDcontroller0]   L_SHOULDER_R, pgain = 1100, dgain = 70
+[PDcontroller0]   L_SHOULDER_Y, pgain = 1100, dgain = 70
+[PDcontroller0]   L_ELBOW_P, pgain = 1200, dgain = 80
+[PDcontroller0]   L_ELBOW_Y, pgain = 1200, dgain = 80
+[PDcontroller0]   L_WRIST_R, pgain = 500, dgain = 24
+[PDcontroller0]   L_WRIST_Y, pgain = 500, dgain = 24
+[PDcontroller0]   L_UTHUMB, pgain = 30, dgain = 3
+[PDcontroller0]   L_LTHUMB, pgain = 30, dgain = 3
+[PDcontroller0]   L_UINDEX, pgain = 30, dgain = 3
+[PDcontroller0]   L_LINDEX, pgain = 30, dgain = 3
+[PDcontroller0]   L_ULITTLE, pgain = 30, dgain = 3
+[PDcontroller0]   L_LLITTLE, pgain = 30, dgain = 3
+[KalmanFilter0] onInitialize()
+[KalmanFilter0]   Q_angle=0.001, Q_rate=0.003, R_angle=1000
+[StateHolder0] onInitialize()
+StateHolder: dt = 0.005
+[DataLogger0] onInitialize()
+[01;34mLoading default global configuration /usr/local/etc/mc_rtc.yaml[00m
+[01;34mLoading additional global configuration "/home/ayumi/.config/mc_rtc/mc_rtc.conf"[00m
+[01;34mGUI server enabled[00m
+[01;34mWill serve data on:[00m
+[01;34m- ipc:///tmp/mc_rtc_pub.ipc[00m
+[01;34m- tcp://*:4242[00m
+[01;34mWill handle requests on:[00m
+[01;34m- ipc:///tmp/mc_rtc_rep.ipc[00m
+[01;34m- tcp://*:4343[00m
+[01;34mLoading additional controller configuration"/usr/local/lib/mc_controller//etc/LIPMWalking.conf"[00m
+[01;34mLoading additional controller configuration"/home/ayumi/.config/mc_rtc/controllers/LIPMWalking.conf"[00m
+[01;34mCreate controller LIPMWalking[00m
+[01;34mMCController(base) ready[00m
+[01;34mRobots loaded in FSM controller:[00m
+[01;34m- jvrc1[00m
+[01;34m- ground[00m
+[01;34mAdded task FSM_posture_jvrc1[00m
+[01;32mInitialized new ModelPredictiveControl solver[00m
+[01;34mLoaded footstep plan "custom_forward"[00m
+[01;32mLIPMWalking controller init done 0x76bde8398a10[00m
+[01;34mCreate controller HalfSitPose[00m
+[01;34mMCController(base) ready[00m
+[01;34mAdded task posture_jvrc1[00m
+[01;32mMCHalfSitPoseController init done 0x76bde86d4690[00m
+[01;32m[MCGlobalControllerServices] Starting ROS services[00m
+[01;34mMCControl::onInitialize() starting[00m
+[01;34mMCControl::onInitialize() finished[00m
+[KalmanFilter0] onActivated(1000)
+[01;34monActivated[00m
+[01;34mInit controller[00m
+[01;34mWill log controller outputs to "/tmp/mc-control-LIPMWalking-2026-12-06-11-48-01.bin"[00m
+[01;34mUpdated latest log symlink: "/tmp/mc-control-LIPMWalking-latest.bin"[00m
+[01;34mAdded task FSM_body6d_jvrc1_base_link[00m
+[01;34mObservers:  -> Encoder (position=estimator,velocity=estimator)[00m
+[01;32mStarting state Initial[00m
+[01;34mRemoved task FSM_body6d_jvrc1_base_link[00m
+[01;32mCompleted Initial[00m
+[01;32mStarting state Standing[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task orientation_jvrc1_base_link[00m
+[01;34mAdded task orientation_jvrc1_WAIST_R_S[00m
+[01;32mCompleted Standing[00m
+[01;32mStarting state DoubleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;32mCompleted DoubleSupport[00m
+[01;32mStarting state SingleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;32mCompleted SingleSupport[00m
+[01;32mStarting state DoubleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;32mCompleted DoubleSupport[00m
+[01;32mStarting state SingleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;35mcop_jvrc1_RightFootCenter: clamping x angular velocity to -0.2[00m
+[01;35mcop_jvrc1_RightFootCenter: x angular velocity back within range[00m
+[01;32mCompleted SingleSupport[00m
+[01;32mStarting state DoubleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;32mCompleted DoubleSupport[00m
+[01;32mStarting state SingleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;35mcop_jvrc1_LeftFootCenter: clamping x angular velocity to 0.2[00m
+[01;35mcop_jvrc1_LeftFootCenter: x angular velocity back within range[00m
+[01;32mCompleted SingleSupport[00m
+[01;32mStarting state DoubleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;32mCompleted DoubleSupport[00m
+[01;32mStarting state SingleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;35mcop_jvrc1_RightFootCenter: clamping x angular velocity to -0.2[00m
+[01;35mcop_jvrc1_RightFootCenter: x angular velocity back within range[00m
+[01;32mCompleted SingleSupport[00m
+[01;32mStarting state DoubleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;32mCompleted DoubleSupport[00m
+[01;32mStarting state SingleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;35mcop_jvrc1_LeftFootCenter: clamping x angular velocity to 0.2[00m
+[01;35mcop_jvrc1_LeftFootCenter: x angular velocity back within range[00m
+[01;35mcop_jvrc1_RightFootCenter: clamping y angular velocity to -0.2[00m
+[01;35mcop_jvrc1_RightFootCenter: y angular velocity back within range[00m
+[01;32mCompleted SingleSupport[00m
+[01;32mStarting state DoubleSupport[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+[01;32mCompleted DoubleSupport[00m
+[01;32mStarting state Standing[00m
+[01;34mRemoved task com_jvrc1[00m
+[01;34mRemoved task cop_jvrc1_LeftFootCenter[00m
+[01;34mRemoved task cop_jvrc1_RightFootCenter[00m
+[01;34mAdded task com_jvrc1[00m
+[01;34mAdded task cop_jvrc1_LeftFootCenter[00m
+[01;34mAdded task cop_jvrc1_RightFootCenter[00m
+PDcontroller0: on Deactivated 
+terminate called after throwing an instance of 'CORBA::OBJECT_NOT_EXIST'

@@ -1,0 +1,28 @@
+[demo] log: sim_floor.flat, 641 entries
+[demo] robot: jvrc1
+[demo] samples=1359 duration=6.79 s dt=5.0 ms
+[demo] user plots: 26, series missing in log: 0
+[demo] single-support phases=5 (3.5 s total, 0.70 s each)
+[demo] CoM height gain=-0.001 m, left-foot height gain=-0.000 m (-0.0 cm/step over 5 steps)
+[demo] DCM est-des (x)                    RMS=   8.4 mm  mean|e|=   5.7 mm  max|e|=  29.5 mm
+[demo] DCM est-des (y)                    RMS=  11.6 mm  mean|e|=   7.5 mm  max|e|=  49.4 mm
+[demo] ZMP meas-distributed (x)           RMS=   9.9 mm  mean|e|=   5.8 mm  max|e|=  45.0 mm
+[demo] ZMP meas-distributed (y)           RMS=  18.2 mm  mean|e|=   9.1 mm  max|e|= 115.4 mm
+[demo] ZMP meas-desired (x)               RMS=  23.6 mm  mean|e|=  14.5 mm  max|e|=  85.0 mm
+[demo] ZMP meas-desired (y)               RMS=  20.8 mm  mean|e|=  14.6 mm  max|e|=  78.5 mm
+[demo] ZMP distributed-desired (x)        RMS=  21.3 mm  mean|e|=  13.9 mm  max|e|=  75.1 mm
+[demo] ZMP distributed-desired (y)        RMS=  28.0 mm  mean|e|=  18.7 mm  max|e|= 108.1 mm
+[demo] measured ZMP inside support bounding box: 99.6 % of samples
+[demo] Left  foot fz: target mean 351 N, |meas-target| RMS 56.0 N
+[demo] Right foot fz: target mean 261 N, |meas-target| RMS 55.4 N
+[demo] total measured fz mean=582 N (robot weight: HRP-4 ~39 kg -> 383 N, JVRC-1 ~62 kg -> 608 N)
+[demo] IMU body tilt from vertical: mean 0.8 deg, max 1.8 deg
+[demo] MPC failures during climb: 0
+[demo] gains in log: kp=nan ki=nan kz=nan Ti=nan | Acop=(0.01,0.01) Adfz=0.0001 Acom=(0,0)
+[demo] gains in paper: kp=5 ki=20 kz=2 Ti=20 | Acop=(0.01,0.01) Adfz=0.0001 Acom=(20,10)
+[demo] plan in log: SSP=0.7 s DSP=0.1 s swing height=0.04 m CoM height=0.85 m | paper: SSP 1.4 s, DSP 0.2 s, apex 24 cm
+[demo] timings (this host, simulation): ControllerRun 1.23 +- 0.60 ms, IK SolverBuildAndSolve 0.21 +- 0.08 ms, Stabilizer 0.35 +- 0.19 ms, MPC n/a (n=0)
+[demo] paper: cycle 1.0+-0.4 ms, IK QP 0.4+-0.1 ms, wrench QP 0.3+-0.1 ms, MPC 0.3+-0.1 ms
+[demo] wrote figures to /out: sim_floor_fig4_dcm_tracking.png, sim_floor_fig5_zmp_tracking.png, sim_floor_forces_swingfoot.png
+[demo] scenario: flat floor (expect >= 4 steps)
+[demo] RESULT: PASS

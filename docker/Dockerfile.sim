@@ -1,0 +1,25 @@
+# Part 2 of the replication: run the 2019 controller (v1.6 snapshot) headless in Choreonoid with JVRC-1.
+# Layered on the author's prebuilt image stephanecaron/lipm_walking_controller:1.6 (Ubuntu 16.04,
+# ROS Kinetic, mc_rtc 1.0, Choreonoid, hrpsys). That image is a Docker schema-1 manifest that current
+# Docker can no longer pull; fetch it with skopeo and load it first:
+#   docker run --rm -v $PWD/img:/out quay.io/skopeo/stable copy \
+#       docker://docker.io/stephanecaron/lipm_walking_controller:1.6 \
+#       docker-archive:/out/lipm16.tar:stephanecaron/lipm_walking_controller:1.6
+#   docker load -i img/lipm16.tar
+# Then:
+#   docker build --progress=plain -f docker/Dockerfile.sim -t osrr/stephane-caron__lipm_walking_controller:sim .
+#   docker run --rm --cpus=3 --name osrr_lipm_sim -e ROS_DOMAIN_ID=268 -v $PWD/docker/out:/out \
+#       osrr/stephane-caron__lipm_walking_controller:sim            # staircase; or: ... run_sim.sh --floor
+#   docker run --rm -v $PWD/docker/out:/out osrr/stephane-caron__lipm_walking_controller:demo \
+#       /repo/docker/run_demo.sh /out/sim_staircase.flat            # analyse the simulated run
+FROM stephanecaron/lipm_walking_controller:1.6
+USER root
+RUN (apt-get update || (sed -i 's#http://[a-z.]*ubuntu.com#http://old-releases.ubuntu.com#' /etc/apt/sources.list && apt-get update)) \
+    && apt-get install -y --no-install-recommends xvfb && rm -rf /var/lib/apt/lists/*
+COPY docker/gui_clicker.cpp /tmp/gui_clicker.cpp
+RUN g++ -std=c++11 -O2 -o /usr/local/bin/gui_clicker /tmp/gui_clicker.cpp -I/usr/local/include -I/usr/include/eigen3 \
+      -L/usr/local/lib -lmc_control_client -lmc_rtc_utils -lpthread
+COPY docker/run_sim.sh /usr/local/bin/run_sim.sh
+USER ayumi
+WORKDIR /home/ayumi
+CMD ["/usr/local/bin/run_sim.sh", "--staircase", "900"]

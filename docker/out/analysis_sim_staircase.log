@@ -1,0 +1,28 @@
+[demo] log: sim_staircase.flat, 641 entries
+[demo] robot: jvrc1
+[demo] samples=3749 duration=18.74 s dt=5.0 ms
+[demo] user plots: 26, series missing in log: 0
+[demo] single-support phases=10 (14.0 s total, 1.40 s each)
+[demo] CoM height gain=0.883 m, left-foot height gain=0.885 m (17.7 cm/step over 5 steps)
+[demo] DCM est-des (x)                    RMS=   8.6 mm  mean|e|=   6.6 mm  max|e|=  25.1 mm
+[demo] DCM est-des (y)                    RMS=   9.8 mm  mean|e|=   6.4 mm  max|e|=  31.5 mm
+[demo] ZMP meas-distributed (x)           RMS=  11.8 mm  mean|e|=   7.2 mm  max|e|=  44.3 mm
+[demo] ZMP meas-distributed (y)           RMS=  13.4 mm  mean|e|=   7.9 mm  max|e|=  59.4 mm
+[demo] ZMP meas-desired (x)               RMS=  19.4 mm  mean|e|=  14.5 mm  max|e|=  54.7 mm
+[demo] ZMP meas-desired (y)               RMS=  14.4 mm  mean|e|=  10.0 mm  max|e|=  58.1 mm
+[demo] ZMP distributed-desired (x)        RMS=  21.0 mm  mean|e|=  15.6 mm  max|e|=  54.0 mm
+[demo] ZMP distributed-desired (y)        RMS=  22.7 mm  mean|e|=  15.5 mm  max|e|=  75.4 mm
+[demo] measured ZMP inside support bounding box: 99.5 % of samples
+[demo] Left  foot fz: target mean 293 N, |meas-target| RMS 73.4 N
+[demo] Right foot fz: target mean 309 N, |meas-target| RMS 56.5 N
+[demo] total measured fz mean=582 N (robot weight: HRP-4 ~39 kg -> 383 N, JVRC-1 ~62 kg -> 608 N)
+[demo] IMU body tilt from vertical: mean 2.0 deg, max 3.7 deg
+[demo] MPC failures during climb: 0
+[demo] gains in log: kp=nan ki=nan kz=nan Ti=nan | Acop=(0.01,0.01) Adfz=0.0001 Acom=(0,0)
+[demo] gains in paper: kp=5 ki=20 kz=2 Ti=20 | Acop=(0.01,0.01) Adfz=0.0001 Acom=(20,10)
+[demo] plan in log: SSP=1.4 s DSP=0.2 s swing height=0.24 m CoM height=0.84 m | paper: SSP 1.4 s, DSP 0.2 s, apex 24 cm
+[demo] timings (this host, simulation): ControllerRun 1.10 +- 0.65 ms, IK SolverBuildAndSolve 0.19 +- 0.04 ms, Stabilizer 0.26 +- 0.15 ms, MPC n/a (n=0)
+[demo] paper: cycle 1.0+-0.4 ms, IK QP 0.4+-0.1 ms, wrench QP 0.3+-0.1 ms, MPC 0.3+-0.1 ms
+[demo] wrote figures to /out: sim_staircase_fig4_dcm_tracking.png, sim_staircase_fig5_zmp_tracking.png, sim_staircase_forces_swingfoot.png
+[demo] scenario: staircase (expect 10 steps, ~0.9 m rise)
+[demo] RESULT: PASS
