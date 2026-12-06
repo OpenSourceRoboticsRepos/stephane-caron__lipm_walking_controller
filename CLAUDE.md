@@ -58,3 +58,10 @@ catkin_make -DCMAKE_BUILD_TYPE=Release   # inside a catkin workspace, installs t
   (mc_rtc ControllerClient that presses "Start standing"/"Start walking"); `docker/run_sim.sh
   [--staircase|--floor] [wall_s]` runs Choreonoid headless with JVRC-1 (ROS master on port 11568), stops
   when the plan is done and converts the mc_rtc log to `/out/sim_<scenario>.flat`.
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/stephane-caron__lipm_walking_controller:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/stephane-caron__lipm_walking_controller:demo osrr/stephane-caron__lipm_walking_controller:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
